@@ -23,8 +23,8 @@
 .philosophyNote > svg { width: 75px; height: 70px; }
 .philosophyNote > span { font-family: var(--font-display); font-size: 26px; font-style: italic; line-height: 1.15; transform: rotate(-5deg); }
 .cardBoard { min-height: 600px; display: flex; align-items: center; justify-content: center; position: relative; padding-top: 25px; }
-.cardPeg { position: absolute; top: 12px; left: calc(50% - 4px); height: 8px; width: 8px; border-radius: 50%; background: var(--sage-dark); box-shadow: 1px 2px 2px #34463833; z-index: 3; }
-.hangingCard { width: 256px; background: var(--sage); border: 1px solid var(--line); padding: 15px; position: relative; box-shadow: 9px 16px 20px #3446381c; border-radius: 5px; cursor: grab; touch-action: none; user-select: none; }
+.cardPeg { position: absolute; top: 12px; left: calc(50% - 4px); height: 8px; width: 8px; border-radius: 50%; background: var(--sage-dark); box-shadow: 1px 2px 2px #36142133; z-index: 3; }
+.hangingCard { width: 256px; background: var(--sage); border: 1px solid var(--line); padding: 15px; position: relative; box-shadow: 9px 16px 20px #3614211c; border-radius: 5px; cursor: grab; touch-action: none; user-select: none; }
 .hangingCard:active { cursor: grabbing; }
 .cordDrawing { position: absolute; inset: 0; height: 100%; width: 100%; color: var(--ink-soft); pointer-events: none; overflow: visible; }
 .cardClip { position: absolute; top: -10px; left: calc(50% - 14px); height: 18px; width: 28px; border: 1px solid var(--ink-soft); border-radius: 8px; background: var(--sand); }

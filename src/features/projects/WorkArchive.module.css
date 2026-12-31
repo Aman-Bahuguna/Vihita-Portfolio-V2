@@ -36,7 +36,7 @@
 .archiveCard:first-child { grid-column: 1 / -1; }
 .archiveCard [data-card-media] { aspect-ratio: 1.45; background: var(--white); border-radius: 0; }
 .archiveCard:first-child [data-card-media] { aspect-ratio: 2.2; }
-.archiveCard [data-card-arrow] { width: 44px; height: 44px; border-radius: 0; background: var(--landing-accent); color: var(--ink); opacity: 1; transform: none; overflow: hidden; }
+.archiveCard [data-card-arrow] { width: 44px; height: 44px; border-radius: 0; background: var(--landing-accent); color: var(--landing-accent-ink); opacity: 1; transform: none; overflow: hidden; }
 .archiveCard [data-card-arrow] > svg { transition: transform .4s var(--ease-out); }
 .archiveCard:hover [data-card-arrow] > svg,.archiveCard:focus-visible [data-card-arrow] > svg { transform: translate(3px,-3px); }
 .archiveCard [data-card-info] { padding-top: var(--space-5); gap: var(--space-4); }
@@ -77,7 +77,7 @@
 .expandWork { margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--landing-line); display: flex; justify-content: space-between; align-items: center; gap: var(--space-5); }
 .expandWork > p { color: var(--landing-muted); font-size: 11px; }
 .expandWork > button { background: transparent; color: var(--landing-text); border-color: var(--landing-line); border-radius: 0; font-size: 12px; gap: var(--space-7); }
-.expandWork > button:hover { background: var(--landing-accent); color: var(--ink); border-color: var(--landing-accent); }
+.expandWork > button:hover { background: var(--landing-accent); color: var(--landing-accent-ink); border-color: var(--landing-accent); }
 .pageEnd { display: flex; justify-content: space-between; align-items: center; gap: var(--space-5); padding-block: var(--space-6); font-size: 13px; }
 .pageEnd > a { display: inline-flex; gap: var(--space-5); align-items: center; }
 @media (max-width: 1050px) {

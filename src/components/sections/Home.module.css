@@ -68,11 +68,11 @@
 .contactTitle { font-size: clamp(70px,10.6vw,166px); line-height: .9; letter-spacing: -.075em; font-weight: 650; }
 .contactTitle > span { display: block; overflow: hidden; padding-bottom: .1em; margin-bottom: -.1em; }
 .contactTitle > span > span { display: block; }
-.contactArrow { width: 120px; height: 120px; border: 1px solid var(--ink); display: grid; place-items: center; margin-bottom: 7px; overflow: hidden; transition: background 350ms, color 350ms; }
+.contactArrow { width: 120px; height: 120px; border: 1px solid var(--landing-accent-ink); display: grid; place-items: center; margin-bottom: 7px; overflow: hidden; transition: background 350ms, color 350ms; }
 .contactArrow > svg { width: 80px; height: 80px; transition: transform 500ms var(--ease-out); }
 .contactHeadline:hover .contactArrow { background: var(--landing-accent-ink); color: var(--landing-accent); }
 .contactHeadline:hover .contactArrow > svg { transform: translate(5px,-5px); }
-.contactRule { margin-top: 55px; height: 1px; background: var(--line); }
+.contactRule { margin-top: 55px; height: 1px; background: currentColor; opacity: .22; }
 .contactDetails { display: grid; grid-template-columns: 1.5fr 1fr .8fr; gap: 40px; margin-top: 30px; }
 .contactDetails > div > p { font-size: 12px; opacity: .75; margin-bottom: 10px; }
 .emailAddress { font-size: clamp(14px,1.5vw,22px); font-weight: 500; letter-spacing: -.025em; overflow-wrap: anywhere; display: block; width: fit-content; user-select: text; }
@@ -142,7 +142,7 @@
   .contactLocation { grid-column: auto; }
   .contactLocation > span { font-size: 13px; }
 }
-.gallery { grid-template-rows: auto auto minmax(0,1fr) auto; background: var(--landing-paper); color: var(--landing-accent-ink); position: relative; }
+.gallery { grid-template-rows: auto auto minmax(0,1fr) auto; background: var(--landing-paper); color: var(--ink); position: relative; }
 .gallery .sectionKicker { color: var(--ink-soft); letter-spacing: .1em; text-transform: uppercase; font-size: .7rem; }
 .galleryTitle > span { color: var(--ink-soft); }
 .galleryIntro > p { color: var(--ink-soft); }

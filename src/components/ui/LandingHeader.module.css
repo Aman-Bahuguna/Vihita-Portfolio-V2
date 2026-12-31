@@ -16,7 +16,8 @@
 .rollingText > span { display: block; transition: transform 400ms var(--ease-out); }
 .nav > a:hover .rollingText > span { transform: translateY(-100%); }
 .navMarker { position: absolute; bottom: 7px; left: 0; width: 1px; height: 2px; background: var(--landing-accent); opacity: 0; transform-origin: left; pointer-events: none; }
-.contactLink { display: flex; align-items: center; justify-content: space-between; gap: 33px; height: 43px; padding-inline: 19px; background: var(--landing-accent); color: var(--landing-accent-ink); font-size: 14px; font-weight: 550; }
+.contactLink { display: flex; align-items: center; justify-content: space-between; gap: 33px; height: 43px; padding-inline: 19px; background: var(--landing-accent); color: var(--landing-accent-ink); font-size: 14px; font-weight: 550; transition: background 200ms; }
+.contactLink:hover { background: var(--landing-accent-hover); }
 .linkArrow { position: relative; width: 20px; height: 20px; display: block; overflow: hidden; }
 .linkArrow > svg { position: absolute; inset: 0; transition: transform 400ms var(--ease-out); }
 .linkArrow > svg:last-child { transform: translate(-21px,21px); }
